@@ -1,0 +1,12 @@
+
+.coverage
+htmlcov/
+.pytest_cache/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.db
+credentials.json
+service-account.json
